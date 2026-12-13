@@ -122,48 +122,6 @@ const gio = {
       <sub><code>React Native</code> <code>Expo</code> <code>SQLite</code></sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GioMjds/Savoury">🍲 Savoury</a></h3>
-      Searchable home-recipe platform with cook profiles, server-rendered pages, and <b>indexed search over 10,000+ recipes</b>.
-      <br/><br/>
-      <sub><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Tailwind CSS</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GioMjds/AzureaHotel">🏨 Azurea Hotel</a></h3>
-      Full booking lifecycle — reserve, verify, confirm, cancel, review — with <b>server-side availability checks</b> and an admin dashboard.
-      <br/><br/>
-      <sub><code>React</code> <code>Django</code> <code>MySQL</code> <code>TypeScript</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GioMjds/WiseWaste">♻️ WiseWaste</a></h3>
-      <b>Location-tagged reporting</b> of illegal dumping and missed collections, with status tracking and an admin queue.
-      <br/><br/>
-      <sub><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Tailwind CSS</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GioMjds/Printify">📄 Printify</a></h3>
-      Online ordering for print shops — <b>upload, configure, and pay in one flow</b>.
-      <br/><br/>
-      <sub><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Tailwind CSS</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GioMjds/Commitly">🔥 Commitly</a></h3>
-      Streak tracker that <b>merges GitHub commit data</b> with manual activity entries, plus coaching prompts.
-      <br/><br/>
-      <sub><code>React Native</code> <code>Firebase</code> <code>Zustand</code> <code>GitHub API</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GioMjds/Chatify">💬 Chatify</a></h3>
-      Real-time chat built on <b>Firebase listeners</b> instead of a custom socket server.
-      <br/><br/>
-      <sub><code>React</code> <code>Firebase</code> <code>JavaScript</code></sub>
-    </td>
-  </tr>
 </table>
 
 <div align="center">
